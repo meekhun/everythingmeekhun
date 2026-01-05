@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERYTHINGMEKHUN</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" style="background-color: pink;" >
+  <div class="container">
+    <a class="navbar-brand text-white text-uppercase" href="#">EVERYTHINGMEEKHUN</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#About">About</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Categories
+          </a>
+
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="./product.html#clothes">Clothes</a></li>
+            <li><a class="dropdown-item" href="./product.html#bags">Bags</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="./product.html#footwears">Footwears</a></li>
+            <li><a class="dropdown-item" href="./product.html#jewelry">Jewelry</a></li>
+          </ul>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link  text-white" href="./product.html" tabindex="-1" aria-disabled="true">products</a>
+        </li>
+      </ul>
+      
+<!-- <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchItems()"> -->
+      <form class="d-flex" onsubmit="searchProducts(event)">
+  <input
+    id="searchInput"
+    class="form-control me-2"
+    type="search"
+    placeholder="Search"
+    aria-label="Search"
+  >
+  <button class="btn btn-outline-light" type="submit">
+    SEARCH
+  </button>
+</form>
+
+
+
+      <!-- <form class="d-flex"  onsubmit="searchProducts(event)">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div> -->
+</nav>
+<!-- jombotron -->
+ <div class=" p-5 bg-dark text-white mt-5" style="background-color: rgb(191, 28, 115);">
+  <h1 class="text-center">EVERYTHING MEEKHUN</h1>
+  <p class="text-center">Style Without Sterotype...</p>
+</div>
+
+<main>
+    <section class="container my-5">
+    
+        <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./image/meekhun.jpg" alt="CEO" width="500" height="400"> </div>
+    <div class="carousel-item">
+      <img src="./image/IMG_4636.JPG" alt="" width="500" height="400"> </div>
+    <div class="carousel-item">
+      <img src="./image/IMG_1206.JPG" alt="" width="500" height="400"> </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="ceo">
+    <h1 style="color: pink;">THE CEO</h1></div><br><br>
+
+<h1>&nbsp;&nbsp;FAQ</h1>
+<div class="accordion mt-2" id="accordionExample" style="background-image: url(./image/IMG_4636.JPG);">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        SIZE
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong> HOW DO I CHOOSE THE RIGHT SIZE</strong><br> We recommend checking our size chart available on each product page. If you are between sizes, we suggest choosing the larger size for a comfortable fit.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        SHIPPING
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>DO YOU SHIP NATIONWIDE/INTERNATIONALLY?</strong><br> Yes, we offer nationwide shipping. International shipping availability and charges are shown at checkout.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        DISCOUNT
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>ARE THERE ANY DISCOUNTS/OFFER?</strong><br> Yes, we regularly run promotions and seasonal sales. Subscribe to our newsletter or follow us on social media to stay updated.
+      </div>
+    </div>
+  </div>
+</div>
+    </section>
+    <section>
+      <div class="ABOUT" id="About">
+      <h1 style="color: pink;display: flex; justify-content: center;">ABOUT THE BRAND</h1><br>
+      <h4>The words EVEYTHING_MEEKHUN is an online store that sells unisex wears.EVERYTHING_MEEKHUN has been in existence since 2022.</h4>
+      <p style="font-weight: 500; font-size: large;"> &nbsp;&nbsp;Over the years, we are proud to have thousands of individual who share passion for fashion,look unique as we serve</p>
+      <ul>
+        <li>TRENDY CHICK</li>
+        <LI>DURABLE QUALITY</LI>
+        <LI>WARDROBE ESSENTIALS</LI>
+        <LI>UNBEATABLE COMFORT</LI>
+        <LI>BEAUTIFUL AESTHTHICS</LI>
+        <LI>STYLE ICON</LI>
+      </ul><br>
+
+      <h1 style="color: pink;">&nbsp;&nbsp;OUR SOCIALS</h1>
+
+      <div class="whatsapp">
+       &nbsp; <i class="fa fa-whatsapp" aria-hidden="true"></i>
+       <a href="https://wa.me/+2347086631566" class="link-primary">
+  Visit Our Store
+</a></div><br>
+      <div class="instagram">
+       &nbsp; <i class="fa fa-instagram" aria-hidden="true"></i></i>
+       <a href="https://www.instagram.com/everything_meekhun_backup" class="link-primary">
+  Visit Our Store
+</a></div><br>
+</div>
+<div class="tiktok">
+       &nbsp; <img src="./image/tiktok.jpeg" alt="" width="13px">
+       <a href="https://www.tiktok.com/@everythingmeekhun?_r=1&_t=ZS-92lzyCij1i4" class="link-primary">
+  Visit Our Store
+</a></div>
+</div>
+
+
+
+    </section>
+</main><br><br><br>
+<footer>
+  <div class="footer" style="background-color: black;color: white;"><br><br><br>
+    <h2 style="display: flex;justify-content: center;">EVERYTHING_MEEKHUN</h2><br>
+   <div class="followus" style="display: flex; justify-content: space-between;">
+    <div class="follow">
+<h4>FOLLOW US ON;</h4>
+<h5><img src="./image/tiktok.jpeg" alt="" width="20px">Everythingmeekhun</h5>
+<h5><i class="fa fa-instagram" aria-hidden="true"></i>Everythingmeekhun</h5></div>
+<img src="./image/em.jpeg" alt="" width="120px"></div>
+<div class="socials" style="display: flex;gap: 1.5rem; justify-content: center;">
+<a href="https://wa.me/+2347086631566" style="font-size: xx-large;"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
+<a href="https://www.instagram.com/everything_meekhun_backup" style=" font-size: xx-large;"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+<a href="https://www.tiktok.com/@everythingmeekhun?_r=1&_t=ZS-92lzyCij1i4"><img src="./image/tiktok.jpeg" alt="" width="30px" style="margin-top: 10px;"></a>
+    </div><br>
+    <h6 style="color: white;margin-right: 8px;">copyright@2026 All right reserved|made with ❤️ by meekhun</h6>
+    </div>
+  
+</footer>
+
+
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="./app.js"></script>
+</body>
+</html>
