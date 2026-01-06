@@ -61,4 +61,38 @@ function searchProducts(event) {
   }
 }
 
-   
+//    function searchProducts(event) {
+//   event.preventDefault(); // stop the form from refreshing
+
+//   const query = document.getElementById("searchInput").value.trim().toLowerCase();
+
+//   if (!query) {
+//     alert("Please enter a search term");
+//     return;
+//   }
+
+//   // Map keywords to product sections
+//   const sectionMap = {
+//     "clothes": "clothes",
+//     "shirt": "clothes",
+//     "t-shirt": "clothes",
+//     "bags": "bags",
+//     "backpack": "bags",
+//     "handbag": "bags",
+//     "footwear": "footwears",
+//     "shoes": "footwears",
+//     "sneakers": "footwears",
+//     "jewelry": "jewelry",
+//     "necklace": "jewelry",
+//     "ring": "jewelry"
+//   };
+
+//   const sectionId = sectionMap[query];
+
+//   if (sectionId) {
+//     // Redirect to product.html with anchor
+//     window.location.href = `product.html#${sectionId}`;
+//   } else {
+//     alert("No matching category found!");
+//   }
+// }
